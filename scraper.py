@@ -1,3 +1,4 @@
+import utils.session
 from time import sleep
 import requests
 from selenium.webdriver.chrome.options import Options
